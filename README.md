@@ -42,7 +42,7 @@ The main objective of this project is to explore healthcare data and extract mea
 ## 📁 Project Files
 
 - `Analysis.sql` – Contains SQL queries used to perform patient visit analysis.
-- `Patients_Visits_Documentation.xlsx' — Dataset, column descriptions, and notes on the analysis.
+- `Patients_Visits_Documentation.xlsx` — Dataset, column descriptions, and notes on the analysis.
 
 ## 🔍 Key Analysis
 
