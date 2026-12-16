@@ -20,9 +20,8 @@ The main objective of this project is to explore healthcare data and extract mea
 
 ## 🛠️ Tools & Technologies
 
-- MySQL
 - SQL
-- MySQL Workbench
+- Excel for dataset documentation
 
 ## 📊 SQL Concepts Used
 
@@ -43,7 +42,7 @@ The main objective of this project is to explore healthcare data and extract mea
 ## 📁 Project Files
 
 - `Analysis.sql` – Contains SQL queries used to perform patient visit analysis.
-- `Questions.md` – Contains the business questions explored in this project.
+- `Patients_Visits_Documentation.xlsx' — Dataset, column descriptions, and notes on the analysis.
 
 ## 🔍 Key Analysis
 
